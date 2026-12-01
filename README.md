@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/f9fece60-cd00-4067-bbba-b3a7aabd4375" />
 
 # 🎯 Real-Time Object Detection Dashboard (YOLOv8 + Streamlit)
 
