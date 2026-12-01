@@ -1,3 +1,5 @@
+![Uploading image.png…]()
+
 # 🎯 Real-Time Object Detection Dashboard (YOLOv8 + Streamlit)
 
 Welcome to the **Real-Time Object Detection Web Application**! This project combines the blistering speed of **Ultralytics YOLOv8** with the beautiful frontend capabilities of **Streamlit** to create an interactive, live-streaming computer vision dashboard.
